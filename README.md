@@ -6,7 +6,7 @@ Inbox Sentinel reads a raw email and answers one question before any agent touch
 
 - Live demo: **https://inbox-sentinel.zero-wabot.workers.dev** (the page and the API are the same Worker)
 - API: `POST /api/scan`
-- Built for **ForgeHacks** (AI + Cybersecurity track), 20-27 December 2026.
+- Built for **ForgeHacks** (AI + Cybersecurity track). Kickoff 19 Dec 2026 19:00 EET; written 20 Dec 2026 between 02:00 and 04:30 EET; first commit 04:29 EET. Everything in the repo was written in that window.
 
 ---
 
