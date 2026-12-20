@@ -74,7 +74,7 @@
   <h1>Inbox Sentinel</h1>
   <span class="tag">an email-facing agent that treats every message as untrusted input</span>
   <span class="pill">deterministic engine</span>
-  <span class="pill">no email leaves this page</span>
+  <span class="pill">no third-party calls</span>
 </header>
 
 <main>
@@ -103,7 +103,8 @@
 
 <footer>
   Sender signals look at identity and headers; content signals look for instructions aimed at the agent.
-  Nothing here executes what an email asks for. The engine does not verify SPF, DKIM or DMARC
+  Nothing here executes what an email asks for. The email is sent to this Worker for scanning and is not
+  stored, logged or forwarded anywhere else. The engine does not verify SPF, DKIM or DMARC
   cryptographically: it reads the Authentication-Results header when the mail server wrote one.
 </footer>
 

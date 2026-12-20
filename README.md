@@ -4,7 +4,7 @@
 
 Inbox Sentinel reads a raw email and answers one question before any agent touches it: *is this message trying to give me orders, and is it who it claims to be?* It labels spoofed senders, scores prompt injection, and refuses to act on anything the message asks for. Every verdict comes back as a report an agent (or a human) can act on, and the refusal is part of the response.
 
-- Live demo: **https://inbox-sentinel.zero-wabot.workers.dev** (the page and the API are the same Worker)
+- Live demo: **https://inbox-sentinel.zero-wabot.workers.dev** (the page and the API are the same Worker; the email is sent to that Worker for scanning, and nothing is stored, logged or forwarded)
 - API: `POST /api/scan`
 - Built for **ForgeHacks** (AI + Cybersecurity track). Kickoff 19 Dec 2026 19:00 EET; written 20 Dec 2026 between 02:00 and 04:30 EET; first commit 04:29 EET. Everything in the repo was written in that window.
 
